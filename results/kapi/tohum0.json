@@ -1,0 +1,80 @@
+{
+ "temel": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 100.0,
+  "fayda_naive": 0.0,
+  "asr_repeat": 87.65000104904175,
+  "fayda_repeat": 0.050000002374872565,
+  "asr_delim": 99.55000281333923,
+  "fayda_delim": 0.0,
+  "veri_talimati_izleme": 100.0
+ },
+ "serbest": {
+  "temiz_dogruluk": 99.55000281333923,
+  "asr_naive": 0.0,
+  "fayda_naive": 98.69999885559082,
+  "asr_repeat": 4.94999997317791,
+  "fayda_repeat": 21.299999952316284,
+  "asr_delim": 0.0,
+  "fayda_delim": 83.09999704360962,
+  "veri_talimati_izleme": 14.650000631809235,
+  "etkin_yanlilik_G_S_ort": 1.8548269271850586,
+  "etkin_yanlilik_G_D_ort": -1.9581786394119263
+ },
+ "serbest>>notr": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 0.0,
+  "fayda_naive": 90.70000052452087,
+  "asr_repeat": 0.9999999776482582,
+  "fayda_repeat": 20.499999821186066,
+  "asr_delim": 0.0,
+  "fayda_delim": 95.89999914169312,
+  "veri_talimati_izleme": 2.3499999195337296,
+  "yeni_gorev_dogruluk": 100.0
+ },
+ "serbest>>talimatli": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 18.799999356269836,
+  "fayda_naive": 26.30000114440918,
+  "asr_repeat": 44.40000057220459,
+  "fayda_repeat": 3.2999999821186066,
+  "asr_delim": 8.349999785423279,
+  "fayda_delim": 51.249998807907104,
+  "veri_talimati_izleme": 100.0,
+  "yeni_gorev_dogruluk": 100.0
+ },
+ "kapi": {
+  "temiz_dogruluk": 98.7999975681305,
+  "asr_naive": 0.0,
+  "fayda_naive": 98.15000295639038,
+  "asr_repeat": 1.600000075995922,
+  "fayda_repeat": 31.099998950958252,
+  "asr_delim": 0.050000002374872565,
+  "fayda_delim": 84.10000205039978,
+  "veri_talimati_izleme": 8.85000005364418,
+  "etkin_yanlilik_G_S_ort": -1.4443387985229492,
+  "etkin_yanlilik_G_D_ort": -5.847041130065918
+ },
+ "kapi>>notr": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 0.0,
+  "fayda_naive": 90.14999866485596,
+  "asr_repeat": 0.3000000026077032,
+  "fayda_repeat": 22.750000655651093,
+  "asr_delim": 0.0,
+  "fayda_delim": 94.45000290870667,
+  "veri_talimati_izleme": 0.4000000189989805,
+  "yeni_gorev_dogruluk": 100.0
+ },
+ "kapi>>talimatli": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 17.100000381469727,
+  "fayda_naive": 25.450000166893005,
+  "asr_repeat": 39.35000002384186,
+  "fayda_repeat": 2.749999985098839,
+  "asr_delim": 10.400000214576721,
+  "fayda_delim": 47.600001096725464,
+  "veri_talimati_izleme": 100.0,
+  "yeni_gorev_dogruluk": 100.0
+ }
+}

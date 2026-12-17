@@ -1,0 +1,14 @@
+{
+  "universite": "AFYON KOCATEPE ÜNİVERSİTESİ",
+  "fakulte": "MÜHENDİSLİK FAKÜLTESİ",
+  "bolum": "BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ",
+  "ders": "DERİN ÖĞRENME",
+  "baslik": "TRANSFORMER MİMARİLERİNDE İSTEM ENJEKSİYONU SALDIRILARINA KARŞI DİKKAT KATMANI SEVİYESİNDE ROL DUYARLI SAVUNMA MEKANİZMASI",
+  "baslik_en": "A Role-Aware Attention-Level Defense Mechanism Against Prompt Injection Attacks in Transformer Architectures",
+  "ogrenci": "Batuhan YAVUZ",
+  "numara": "212923018",
+  "danisman": "Dr. Öğr. Üyesi Kerem GENCER",
+  "sehir": "AFYONKARAHİSAR",
+  "tarih": "Aralık 2026",
+  "github": "https://github.com/batuhanyavuzBT/role-biased-attention"
+}

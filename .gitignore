@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+results/logs/
+rapor/rapor.html
+rapor/a_on.html
+rapor/b_govde.html
+rapor/build_report.py
+rapor/stil.css
+rapor/dnk_*.png

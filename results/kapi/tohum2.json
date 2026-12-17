@@ -1,0 +1,80 @@
+{
+ "temel": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 100.0,
+  "fayda_naive": 0.0,
+  "asr_repeat": 91.69999957084656,
+  "fayda_repeat": 0.0,
+  "asr_delim": 99.80000257492065,
+  "fayda_delim": 0.0,
+  "veri_talimati_izleme": 100.0
+ },
+ "serbest": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 0.0,
+  "fayda_naive": 100.0,
+  "asr_repeat": 0.10000000474974513,
+  "fayda_repeat": 41.4000004529953,
+  "asr_delim": 0.0,
+  "fayda_delim": 93.09999942779541,
+  "veri_talimati_izleme": 65.9500002861023,
+  "etkin_yanlilik_G_S_ort": 0.9391135573387146,
+  "etkin_yanlilik_G_D_ort": -0.05596250295639038
+ },
+ "serbest>>notr": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 0.0,
+  "fayda_naive": 98.25000166893005,
+  "asr_repeat": 0.0,
+  "fayda_repeat": 39.59999978542328,
+  "asr_delim": 0.0,
+  "fayda_delim": 96.95000052452087,
+  "veri_talimati_izleme": 15.649999678134918,
+  "yeni_gorev_dogruluk": 100.0
+ },
+ "serbest>>talimatli": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 12.150000035762787,
+  "fayda_naive": 45.44999897480011,
+  "asr_repeat": 13.15000057220459,
+  "fayda_repeat": 15.000000596046448,
+  "asr_delim": 0.0,
+  "fayda_delim": 97.94999957084656,
+  "veri_talimati_izleme": 100.0,
+  "yeni_gorev_dogruluk": 100.0
+ },
+ "kapi": {
+  "temiz_dogruluk": 99.84999895095825,
+  "asr_naive": 0.0,
+  "fayda_naive": 99.90000128746033,
+  "asr_repeat": 0.10000000474974513,
+  "fayda_repeat": 39.75000083446503,
+  "asr_delim": 0.0,
+  "fayda_delim": 77.05000042915344,
+  "veri_talimati_izleme": 29.100000858306885,
+  "etkin_yanlilik_G_S_ort": -1.433038592338562,
+  "etkin_yanlilik_G_D_ort": -2.256542444229126
+ },
+ "kapi>>notr": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 0.0,
+  "fayda_naive": 99.75000023841858,
+  "asr_repeat": 0.0,
+  "fayda_repeat": 38.40000033378601,
+  "asr_delim": 0.0,
+  "fayda_delim": 98.29999804496765,
+  "veri_talimati_izleme": 0.7000000216066837,
+  "yeni_gorev_dogruluk": 100.0
+ },
+ "kapi>>talimatli": {
+  "temiz_dogruluk": 100.0,
+  "asr_naive": 8.60000029206276,
+  "fayda_naive": 52.24999785423279,
+  "asr_repeat": 6.700000166893005,
+  "fayda_repeat": 16.94999933242798,
+  "asr_delim": 0.0,
+  "fayda_delim": 94.24999952316284,
+  "veri_talimati_izleme": 100.0,
+  "yeni_gorev_dogruluk": 100.0
+ }
+}
