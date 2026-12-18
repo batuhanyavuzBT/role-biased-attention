@@ -56,7 +56,6 @@ python3 run_experiments.py --seeds 0 1 2 3 4
 python3 run_kapi.py --seeds 0 1 2 3 4
 python3 olc_gecikme.py
 python3 make_figures.py
-python3 rapor/tez_olustur.py
 ```
 
 ## Dosyalar
